@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon --exec ts-node index.ts",
+    "start": "node init && nodemon --exec ts-node index.ts",
     "migrate": "knex migrate:latest",
     "seed": "knex seed:run",
-    "dev": "ts-node-dev index.ts"
+    "dev": "node init && ts-node-dev index.ts"
   },
   "keywords": [],
   "author": "",
@@ -22,6 +22,7 @@
     "jsonwebtoken": "^9.0.2",
     "knex": "^3.1.0",
     "mysql2": "^3.11.0",
+    "node-fetch": "^3.3.2",
     "validator": "^13.12.0"
   },
   "devDependencies": {
