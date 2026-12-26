@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node init && nodemon --exec ts-node index.ts",
+    "start": "nodemon --exec ts-node index.ts",
     "migrate": "knex migrate:latest",
     "seed": "knex seed:run",
-    "dev": "node init && ts-node-dev index.ts"
+    "dev": "ts-node-dev index.ts"
   },
   "keywords": [],
   "author": "",
